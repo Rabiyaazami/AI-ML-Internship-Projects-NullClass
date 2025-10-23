@@ -1,0 +1,15 @@
+python-dateutil
+numpy
+pandas
+opencv-contrib-python
+matplotlib
+scikit-learn
+tensorflow
+keras
+pillow
+mediapipe
+PySimpleGUI
+openpyxl
+tqdm
+ultralytics
+scipy
