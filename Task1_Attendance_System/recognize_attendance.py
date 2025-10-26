@@ -8,7 +8,7 @@ from utils import recognize_face
 # time-based access
 current_time = datetime.now().time()
 if not (datetime.strptime("09:30", "%H:%M").time() <= current_time <= datetime.strptime("10:00", "%H:%M").time()):
-    print("⏰ Attendance window closed. Run only between 9:30AM–10:00AM.")
+    print("Attendance window closed. Run only between 9:30AM–10:00AM.")
     exit()
 
 with open("models/face_recognizer.pkl", "rb") as f:
@@ -55,5 +55,5 @@ cv2.destroyAllWindows()
 df = pd.DataFrame(attendance)
 os.makedirs("output", exist_ok=True)
 df.to_csv("output/attendance_log.csv", index=False)
-print("✅ Attendance marked successfully and saved in output/attendance_log.csv")
+print("Attendance marked successfully and saved in output/attendance_log.csv")
 
